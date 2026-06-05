@@ -33,13 +33,13 @@ function Student(name, age, grade) {
     };
 }
 
-const student1 = new Student("Alice", 20, "Junior");
-const student2 = new Student("Bob", 21, "Senior");
-const student3 = new Student("Charlie", 19, "Sophomore");
+const student1 = new Student("Yaghya", 20, "11");
+const student2 = new Student("Bob", 21, "12");
+const student3 = new Student("Charlie", 19, "8");
 
 const university = {
     name: "Tech University",
-    location: "San Francisco",
+    location: "Cape Town",
     departments: ["Computer Science", "Engineering", "Arts"],
     stats: {
         founded: 1985,
@@ -51,11 +51,11 @@ const university = {
     },
     contact: {
         email: "info@techuni.edu",
-        phone: "555-0199"
+        phone: "555-199-9999"
     }
 };
 
-console.log("--- Scope Demonstration ---");
+console.log("Scope Demonstration");
 demonstrateLocalScope();
 tryModifyVariables();
 console.log("Global count after tryModifyVariables:", globalCount);
